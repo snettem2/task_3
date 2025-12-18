@@ -1,0 +1,35 @@
+/* ===== Logo Frame ===== */
+.logo {
+    background-color: #e6f2ff;
+    font-family: Arial;
+    border: 3px solid #003366;
+}
+
+/* ===== Title Frame ===== */
+.title {
+    background-color: #ffe6e6;
+    font-family: Georgia;
+    text-align: center;
+    border: 3px solid #800000;
+}
+
+/* ===== Genre Selection Frame ===== */
+.genre {
+    background-color: #f0f0f0;
+    font-family: Verdana;
+    border: 3px solid #555555;
+}
+
+/* ===== Left Books List Frame ===== */
+.left {
+    background-color: #e6ffe6;
+    font-family: "Times New Roman";
+    border: 3px solid #006600;
+}
+
+/* ===== Right Book Details Frame ===== */
+.right {
+    background-color: #fff9e6;
+    font-family: Arial;
+    border: 3px solid #cc9900;
+}
